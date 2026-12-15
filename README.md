@@ -4,92 +4,170 @@
     <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/hero-light-static.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Video Editor Architect: entrenas tu estilo de edición y Claude edita tus reels con él" src="assets/hero-dark.svg" width="100%">
+    <img alt="Starbots Video Editor: Claude dirige, Remotion renderiza y tu marca firma cada reel" src="assets/hero-dark.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="#inicio-rápido"><img src="https://img.shields.io/badge/Claude_Code-Agente-D97757?style=for-the-badge&logo=claude&logoColor=white&labelColor=0B0F14" alt="Agente para Claude Code"></a>
-  <a href="https://www.remotion.dev"><img src="https://img.shields.io/badge/Remotion-4-8AA4C8?style=for-the-badge&labelColor=0B0F14" alt="Remotion 4"></a>
-  <a href="#requisitos"><img src="https://img.shields.io/badge/macOS_·_Windows-E6EDF3?style=for-the-badge&labelColor=0B0F14" alt="macOS y Windows"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-22C55E?style=for-the-badge&labelColor=0B0F14" alt="Licencia MIT"></a>
-  <a href="README.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-FF6B4A?style=for-the-badge&labelColor=0B0F14" alt="Español"></a>
-  <a href="README.en.md"><img src="https://img.shields.io/badge/Lang-English-0B0F14?style=for-the-badge" alt="English"></a>
+  <a href="#inicio-rápido"><img src="https://img.shields.io/badge/Claude_Code-Agente-7016EF?style=for-the-badge&logo=claude&logoColor=white&labelColor=050307" alt="Agente para Claude Code"></a>
+  <a href="https://www.remotion.dev"><img src="https://img.shields.io/badge/Remotion-4-A252FA?style=for-the-badge&labelColor=050307" alt="Remotion 4"></a>
+  <a href="#requisitos-y-costos"><img src="https://img.shields.io/badge/Windows_·_macOS-7016EF?style=for-the-badge&labelColor=050307" alt="Windows y macOS"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-A252FA?style=for-the-badge&labelColor=050307" alt="Licencia MIT"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-7016EF?style=for-the-badge&labelColor=050307" alt="Español"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/Lang-English-A252FA?style=for-the-badge&labelColor=050307" alt="English"></a>
 </p>
 
-<p align="center"><b>Entrena tu estilo. Claude edita tus reels.</b></p>
+<p align="center"><b>Tu estilo de edición, tu guion, tu voz (o una gratis) y tu marca en cada reel. Claude edita; tú apruebas.</b></p>
 
 <p align="center">
-Video Editor Architect es un editor de reels que corres con Claude Code. Entrenas <b>tu</b> estilo de edición (subtítulos, tarjetas de palabra clave, ritmo, cortes, sonido) a partir de tus reels o de los creadores que te gustan. Luego Claude edita tus crudos con él: decide qué sale en pantalla y cuándo, los scripts hacen las cuentas y <a href="https://www.remotion.dev">Remotion</a> renderiza el MP4. Si publicas reels seguido y ya te cansaste de explicarle a cada editor cómo te gustan, es para ti.
+Starbots Video Editor es un editor de reels que corres con Claude Code. Entrenas <b>tu</b> estilo de edición (subtítulos, tarjetas de palabra clave, ritmo, cortes, sonido) y Claude edita tus crudos con él: decide qué sale en pantalla y cuándo, los scripts hacen las cuentas y <a href="https://www.remotion.dev">Remotion</a> renderiza el MP4. La edición Starbots le suma lo que pasa <b>antes</b> de editar (guion y gancho), voz en off <b>gratis y local</b> para reels sin cara, B-roll con <b>modelos abiertos</b> sin pagar plataformas caras, y la <b>marca de agua</b> de Starbots en cada reel.
 </p>
 
 <p align="center">
+Basado en <a href="https://github.com/soyenriquerocha/video-editor-architect">video-editor-architect</a> de Enrique Rocha (@soyenriquerocha), licencia MIT.
+</p>
+
+<p align="center">
+  <a href="#qué-hay-de-nuevo-en-la-edición-starbots">Qué hay de nuevo</a> ·
   <a href="#así-se-ve">Así se ve</a> ·
   <a href="#inicio-rápido">Inicio rápido</a> ·
   <a href="#qué-hace">Qué hace</a> ·
-  <a href="#requisitos">Requisitos</a> ·
-  <a href="#cómo-se-guarda-tu-estilo">Tu estilo</a> ·
   <a href="#skills">Skills</a> ·
-  <a href="#llaves-y-gastos">Llaves y gastos</a> ·
+  <a href="#requisitos-y-costos">Requisitos y costos</a> ·
+  <a href="#marca-de-agua">Marca de agua</a> ·
+  <a href="#estructura-del-repo">Estructura</a> ·
   <a href="#preguntas-frecuentes">FAQ</a> ·
-  <a href="#acerca-de">Acerca de</a>
+  <a href="#créditos-y-licencias">Créditos</a> ·
+  <a href="#la-serie-starbots-studio">La serie</a>
 </p>
 
 ---
 
+## Qué hay de nuevo en la edición Starbots
+
+| | video-editor-architect (original) | starbots-video-editor (esta edición) |
+|---|---|---|
+| Motor de edición (cortes, subtítulos, tarjetas, director, render, QA) | ✅ | ✅ igual, sin cambios en su lógica |
+| Estilo entrenado con tus reels o los de otros creadores | ✅ | ✅ |
+| **Marca de agua** en cada reel | — | ✅ símbolo de Starbots, activa por defecto, configurable o apagable ([detalles](#marca-de-agua)) |
+| **Gancho** de los primeros 3 s | Titular borrador + revisión con `voice.md` | ✅ + `/ganchos`: diagnóstico con 4 fallas, 3 opciones de formatos distintos, rehook y open loop, y todo bajado a `notas-director.json` |
+| **Guion y storyboard** antes de grabar | — | ✅ `/guion`: idea con evidencia, guion con gancho → tensión → payoff → CTA, storyboard, revisión y plan semanal |
+| **Voz en off** para reels sin cara | — | ✅ `/voz-local`: Kokoro-82M en tu CPU, gratis y sin internet; WAV + timeline + SRT + crudo vertical MP4 |
+| **B-roll generado con IA** | — | ✅ `/broll-ia`: plan, licencias y costo de modelos abiertos (ComfyUI) vía [starbots-creative-studio](https://github.com/Lu1Startbots/starbots-creative-studio), y entrada al reel con `procesar-inserts.ts` |
+| Avisos de terceros | `NOTICE`, `biblioteca/LICENCIAS.md` | ✅ + `THIRD_PARTY_NOTICES.md` y `third_party/licenses/` con cada licencia completa |
+| Idioma | Español e inglés | Español primero, inglés completo |
+
 ## Así se ve
 
-Escribes `/empezar` y el agente te lleva paso a paso, una pregunta a la vez. Así arranca (recortado):
+Escribes `/empezar` y el agente te lleva paso a paso, una pregunta a la vez. Después, un reel nuevo va así (recortado):
 
 ```text
-Tú        /empezar
+Tú        /guion "cómo contestar 50 mensajes de clientes en 5 minutos"
 
-Claude    ¿En qué idioma prefieres que trabajemos: español o inglés?
+Claude    Pregunta central: ¿cómo contesto rápido sin sonar a robot?
+          Pilar: herramientas · Formato: maestro · ~35 s · CTA: "comenta PLANTILLA"
+          Afirmaciones: "50 mensajes en 5 min" → observado (tu captura del 12/12) ✓
+          Storyboard de 5 escenas listo. ¿Lo revisamos con /ganchos?
 
-Tú        Español.
+Tú        /ganchos
 
-Claude    Reviso tu instalación con el doctor (solo lectura).
-          ✓ Node 24 · ✓ ffmpeg · ✓ whisper.cpp y sus modelos · ✗ yt-dlp
-          Falta yt-dlp, que sirve para bajar tus reels gratis. Córrelo así
-          y me avisas:  brew install yt-dlp
+Claude    3 opciones (maestro · contrario · prueba primero). Recomiendo la 2:
+          Voz: "Deja de contestar uno por uno."
+          Titular: "50 mensajes" / "en 5 minutos"
+          Primer cuadro: tu bandeja con 50 sin leer → 0 en 2 s.
+          Rehook (s 6): "y el truco no es la IA".
 
-Tú        Listo.
+Tú        Grabé. /editar entrada/crudo.mp4
 
-Claude    El doctor ya sale completo. ¿Cómo quieres que te llame?
+Claude    Texto propuesto sin aires ni repeticiones. ¿Lo apruebas?
           ...
-
-Claude    ¿De dónde sale tu estilo?
-          a) De tus reels publicados (gratis con yt-dlp o una carpeta de MP4)
-          b) De creadores que tú nombres como referencia
-          c) Empezar con base-neutra y entrenar después
-
-Tú        a, de mis reels.
-
-Claude    Va. Los bajo con yt-dlp desde tu perfil y mido subtítulos, tarjetas,
-          ritmo, encuadre y sonido. Te enseño un resumen con cada número y
-          su n, y luego me pasas un crudo para el primer reel.
+          Borrador listo: salida/borrador-v1.mp4 · cumple X de Y reglas (Z N/A)
+          Marca de agua de Starbots abajo a la derecha, dentro de la zona segura.
 ```
 
 Si algo cuesta dinero, Claude te dice cuánto y espera tu "sí" en ese mismo turno.
 
 ## Inicio rápido
 
-**Antes:** Node.js 24, Git y Claude Code con tu cuenta. Las guías de [macOS](docs/instalar-macos.es.md) y [Windows](docs/instalar-windows.es.md) explican cada uno.
+### Windows (PowerShell)
 
-Clona el repo y entra:
+**Dónde:** todo se corre en **PowerShell de tu compu**. Ábrelo así: tecla Windows → escribe `PowerShell` → Enter.
 
-```bash
-git clone https://github.com/soyenriquerocha/video-editor-architect.git mi-editor
-cd mi-editor
-npm ci
-npm run instalar          # te muestra el plan: qué falta y cómo se instala
-npm run instalar -- --si  # con tu sí, lo instala
-claude
-```
+1. Instala Git, Node.js 24 y Claude Code (una sola vez). Al terminar, **cierra PowerShell y ábrelo otra vez**:
 
-Dentro de Claude Code escribe `/empezar`.
+   ```powershell
+   winget install --id Git.Git -e
+   winget install --id OpenJS.NodeJS.LTS -e
+   irm https://claude.ai/install.ps1 | iex
+   ```
 
-`npm run instalar` solo instala lo que falta en tu sistema (macOS o Windows): ffmpeg, whisper.cpp y sus modelos, uv y Python, yt-dlp, Chromium y las fuentes. Nunca usa `sudo` ni toca tus llaves; lo que pide contraseña te lo da para que lo corras tú. Después, `npx tsx herramientas/doctor.ts` confirma que todo está.
+2. Baja el editor e instala lo que falte (ffmpeg, whisper.cpp y sus modelos, uv y Python, yt-dlp, Chromium, fuentes). `npm run instalar` primero te muestra el plan; `-- --si` lo instala:
+
+   ```powershell
+   cd $HOME\Documents
+   git clone https://github.com/Lu1Startbots/starbots-video-editor.git mi-editor
+   cd mi-editor
+   npm ci
+   npm run instalar
+   npm run instalar -- --si
+   ```
+
+3. (Opcional) Voz en off gratis. Baja ~354 MB una sola vez:
+
+   ```powershell
+   uv pip install --python .venv\Scripts\python.exe -r herramientas/voz-local/requirements.txt
+   .venv\Scripts\python.exe herramientas/voz-local/descargar_modelos.py
+   ```
+
+4. Abre Claude Code dentro de la carpeta y escribe `/empezar`:
+
+   ```powershell
+   claude
+   ```
+
+Detalle de cada pieza y qué cambia en Windows: [docs/instalar-windows.es.md](docs/instalar-windows.es.md).
+
+### macOS (Terminal)
+
+**Dónde:** todo se corre en **Terminal de tu Mac**. Ábrelo así: Cmd + Espacio → escribe `Terminal` → Enter.
+
+1. Instala las herramientas de Apple, [Homebrew](https://brew.sh), Node.js 24 y Claude Code (una sola vez):
+
+   ```bash
+   xcode-select --install
+   brew install node@24
+   echo 'export PATH="/opt/homebrew/opt/node@24/bin:$PATH"' >> ~/.zshrc
+   source ~/.zshrc
+   curl -fsSL https://claude.ai/install.sh | bash
+   ```
+
+2. Baja el editor e instala lo que falte:
+
+   ```bash
+   cd ~/Documents
+   git clone https://github.com/Lu1Startbots/starbots-video-editor.git mi-editor
+   cd mi-editor
+   npm ci
+   npm run instalar
+   npm run instalar -- --si
+   ```
+
+3. (Opcional) Voz en off gratis:
+
+   ```bash
+   uv pip install --python .venv/bin/python -r herramientas/voz-local/requirements.txt
+   .venv/bin/python herramientas/voz-local/descargar_modelos.py
+   ```
+
+4. Abre Claude Code y escribe `/empezar`:
+
+   ```bash
+   claude
+   ```
+
+Detalle de cada pieza: [docs/instalar-macos.es.md](docs/instalar-macos.es.md).
+
+`npm run instalar` solo instala lo que falta. Nunca usa `sudo` ni toca tus llaves; lo que pide contraseña te lo da para que lo corras tú. Después, `npx tsx herramientas/doctor.ts` confirma que todo está.
 
 ## Qué hace
 
@@ -102,6 +180,10 @@ Dentro de Claude Code escribe `/empezar`.
 
 Tú eliges de dónde sale: tus reels publicados (`/aprender-estilo`), creadores que tú nombres (`/entrenar-estilo`) o `base-neutra` para editar hoy y entrenar después. El resultado es un perfil en `estilo/estilos/<id>/` que empieza `en-prueba` y pasa a `aprobado` cuando tú lo dices. Lo que no se pudo medir queda como `N/A`, con lo que falta.
 
+### Guion y gancho antes de grabar *(Starbots)*
+
+`/guion` convierte una idea en un guion con una sola pregunta central, cada afirmación con su clase (observado, inferido, desconocido) y su fuente, gancho → tensión → payoff → un CTA, y un storyboard donde cada frase tiene algo que mostrar. `/ganchos` revisa los primeros 3 segundos con 4 fallas (tarda, confunde, no le importa, no le intriga) y un panel de 6 espectadores, propone 3 ganchos de formatos distintos y deja el titular, las tarjetas y el primer insert listos en `notas-director.json`.
+
 ### Cortes sin aires
 
 <picture>
@@ -110,6 +192,10 @@ Tú eliges de dónde sale: tus reels publicados (`/aprender-estilo`), creadores 
 </picture>
 
 whisper.cpp transcribe tu crudo en tu compu y Claude te propone el texto sin silencios ni tomas repetidas. Tú lo apruebas antes de cortar nada. Si tu estilo lo pide, la toma se acelera sin cambiar el tono de tu voz. El original no se toca.
+
+### Voz en off gratis *(Starbots)*
+
+¿Reel sin cara o sin tiempo de grabar? `/voz-local` lee tu guion con [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (pesos abiertos, Apache-2.0) en tu CPU: sin llaves, sin cuenta y sin pagar por minuto. Entrega `narracion.wav`, un timeline por frase, un `.srt` y, si quieres, un crudo vertical `narracion.mp4` que `/editar` edita como cualquier otro.
 
 ### Subtítulos y tarjetas
 
@@ -129,14 +215,18 @@ Subtítulos de 2–3 palabras con el tamaño y la posición de tu estilo, y tarj
 
 Claude decide qué entra y cuándo: logos y stickers de tu biblioteca, efectos de sonido sin repetir, tus capturas y demos de pantalla grabadas con `/grabar-demo`. Lo que decide va en `notas-director.json`, y tu perfil gana cuando choca con el borrador.
 
-### Render y revisión
+### B-roll con modelos abiertos *(Starbots)*
+
+Cuando una parte del guion no tiene qué mostrar, `/broll-ia` arma un plan corto de tomas (propósito, modelo, licencia, duración, aspecto y costo), te pide un sí antes de gastar, y la generación corre en [starbots-creative-studio](https://github.com/Lu1Startbots/starbots-creative-studio) con ComfyUI y modelos de pesos abiertos, en tu GPU o en una alquilada por hora. El resultado entra al reel con `procesar-inserts.ts` como cualquier insert. Un B-roll generado nunca se usa como prueba de algo.
+
+### Render, revisión y marca de agua
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-render-static.svg">
   <img alt="Render a final-v1.mp4, sonoridad a −14 LUFS y validación de zona segura, tiempos y encimados" src="assets/banner-render.svg" width="100%">
 </picture>
 
-Remotion renderiza a 1440×2560 (y en 4K si tu crudo es 4K) a −14 LUFS / −1.5 dBTP. Antes, `validar.ts` revisa la edición con reglas fijas y te dice "cumple X de Y reglas (Z N/A)"; después, QA con hojas de contacto.
+Remotion renderiza a 1440×2560 (y en 4K si tu crudo es 4K) a −14 LUFS / −1.5 dBTP, con la marca de agua de Starbots encima de todo, dentro de la zona segura. Antes, `validar.ts` revisa la edición con reglas fijas y te dice "cumple X de Y reglas (Z N/A)"; después, QA con hojas de contacto.
 
 ### Aprende de tus correcciones
 
@@ -147,84 +237,139 @@ Remotion renderiza a 1440×2560 (y en 4K si tu crudo es 4K) a −14 LUFS / −1.
 
 Con `/ajustar "<qué cambiar>"` sale una versión nueva (la anterior queda de solo lectura). Si es una preferencia general, se guarda en tu perfil con tus palabras y la fecha, así el siguiente reel ya arranca con ella.
 
-## Requisitos
+## Skills
 
-| | macOS | Windows |
+| Skill | Qué hace | Ejemplo |
 |---|---|---|
-| Guía de instalación | [docs/instalar-macos.es.md](docs/instalar-macos.es.md) | [docs/instalar-windows.es.md](docs/instalar-windows.es.md) |
+| `/empezar` | Configuración guiada y primer reel | `/empezar` |
+| `/guion` *(Starbots)* | Idea con evidencia, guion, storyboard y revisión antes de grabar; plan semanal | `/guion "cómo cobrar por adelantado sin perder clientes"` · `/guion semana` |
+| `/ganchos` *(Starbots)* | Diagnostica y escribe el gancho (0–3 s), rehook y open loop, y lo baja al editor | `/ganchos 2026-12-15-cobrar` |
+| `/voz-local` *(Starbots)* | Voz en off gratis y local con Kokoro-82M; crudo vertical para `/editar` | `/voz-local guion.md --slug 2026-12-15-cobrar --video` |
+| `/broll-ia` *(Starbots)* | B-roll con modelos abiertos: plan, licencias, costo con tu sí, y entrada al reel | `/broll-ia 2026-12-15-cobrar` |
+| `/editar` (o "edita este video") | Edita un crudo de principio a fin con un estilo | `/editar entrada/crudo.mp4` |
+| `/ajustar` | Aplica tus correcciones a un reel ya editado en una versión nueva | `/ajustar "subtítulos más arriba"` |
+| `/aprender-estilo` | Aprende tu estilo de tus reels publicados | `/aprender-estilo` |
+| `/entrenar-estilo` | Entrena un estilo nuevo a partir de creadores que tú nombres | `/entrenar-estilo mi-estilo @creador1 @creador2` |
+| `/sfx` | Maneja tu biblioteca de efectos de sonido | `/sfx revisar` |
+| `/stickers` | Logos de marca y tus propios stickers en PNG | `/stickers logo github` |
+| `/grabar-demo` | Graba una demo de pantalla web para usarla como insert | `/grabar-demo https://ejemplo.com` |
+
+### Habilidades de diseño y video (aparte)
+
+No vienen dentro del repo: cada una se instala aparte, con su licencia. En [docs/habilidades.es.md](docs/habilidades.es.md) está para qué sirve cada una y cómo instalarla: las skills oficiales de Remotion, UI UX Pro Max, las de Emil Kowalski, BRAG y Motion Architect. Vienen anotadas en `.claude/settings.json`, pero no se instalan solas: confía en la carpeta y corre `claude plugin install <nombre>@video-editor-architect --scope project` por cada una que quieras.
+
+## Requisitos y costos
+
+| | Windows | macOS |
+|---|---|---|
+| Guía de instalación | [docs/instalar-windows.es.md](docs/instalar-windows.es.md) | [docs/instalar-macos.es.md](docs/instalar-macos.es.md) |
 | Node.js | 24 o más nuevo | 24 o más nuevo |
 | También | ffmpeg, whisper.cpp, Python con uv, Chrome | ffmpeg, whisper.cpp, Python con uv, Chrome |
 | Claude Code | sí | sí |
-| Cara y OCR | Apple Vision | Python (RapidOCR + MediaPipe en el `.venv` de uv) |
-| Sandbox de Claude Code | sí | no en Windows nativo (sí en WSL2) |
+| Cara y OCR | Python (RapidOCR + MediaPipe en el `.venv` de uv) | Apple Vision |
+| Sandbox de Claude Code | no en Windows nativo (sí en WSL2) | sí |
+| Voz local (opcional) | ~354 MB de modelo, CPU | ~354 MB de modelo, CPU |
+| B-roll con IA (opcional) | GPU NVIDIA propia o alquilada | GPU alquilada (o Apple Silicon con modelos chicos) |
 
-En Windows nativo las reglas del repo siguen valiendo, pero no hay sandbox que las haga cumplir. Si tus modelos de whisper viven en otra carpeta, las guías explican `EDITOR_WHISPER_MODELO`, `EDITOR_VAD_MODELO`, `EDITOR_VAD_CLI` y `EDITOR_MODELOS`.
+En Windows nativo las reglas del repo siguen valiendo, pero no hay sandbox que las haga cumplir. Si tus modelos viven en otra carpeta, las guías explican `EDITOR_WHISPER_MODELO`, `EDITOR_VAD_MODELO`, `EDITOR_VAD_CLI` y `EDITOR_MODELOS` (la voz local usa `EDITOR_MODELOS/kokoro`).
 
-## Cómo se guarda tu estilo
+### Costos
 
-Cada estilo es una carpeta en `estilo/estilos/<id>/`:
-
-- `perfil.md`: las reglas en palabras normales, lo que nunca va, los números de referencia (cada uno con su n y su fuente) y el historial de tus correcciones, literal y con fecha.
-- `perfil.json`: los mismos valores para el código, con una sección `motor` (velocidad, aires, zona segura, subtítulos, tarjetas, stickers y sonido).
-- `aprendizajes.md`: qué funcionó y qué no al entrenarlo.
-- `fuentes.json`: los reels y perfiles de donde salió.
-
-El registro es `estilo/estilos/estilos.json`. Puedes tener varios estilos; si no nombras uno al editar, Claude te pregunta cuál. Tu perfil (`creador.json`), tus estilos y `ESTADO.md` se versionan en **tu** repo privado. Más en [estilo/estilos/README.md](estilo/estilos/README.md).
-
-## Lo que este repo NO trae
-
-Ni videos, ni stickers, ni efectos de sonido, ni memes, ni logos, ni archivos de fuentes. Cada quien pone los suyos y anota la licencia de cada archivo en [biblioteca/LICENCIAS.md](biblioteca/LICENCIAS.md). Las fuentes OFL se bajan de Google Fonts con un script. Tampoco trae el estilo de nadie: el tuyo sale de tus reels o de los creadores que tú nombres.
-
-## Skills
-
-| Comando | Qué hace |
+| Qué | Costo |
 |---|---|
-| `/empezar` | Configuración guiada y primer reel |
-| `/editar` (o "edita este video") | Edita un crudo de principio a fin con un estilo |
-| `/ajustar` | Aplica tus correcciones a un reel ya editado en una versión nueva |
-| `/aprender-estilo` | Aprende tu estilo de tus reels publicados |
-| `/entrenar-estilo` | Entrena un estilo nuevo a partir de creadores que tú nombres |
-| `/sfx` | Maneja tu biblioteca de efectos de sonido |
-| `/stickers` | Logos de marca y tus propios stickers en PNG |
-| `/grabar-demo` | Graba una demo de pantalla web para usarla como insert |
-
-## Habilidades de diseño y video
-
-Ninguna viene dentro del repo: cada una se instala aparte, con su licencia. En [docs/habilidades.es.md](docs/habilidades.es.md) está para qué sirve cada una y cómo instalarla:
-
-- **Skills oficiales de Remotion**, para subtítulos, animación y render.
-- **UI UX Pro Max**, para paletas y tipografía de subtítulos, tarjetas y titular.
-- **Skills de Emil Kowalski**, para que las animaciones se sientan bien (curvas, tiempos).
-- **BRAG**, para el video de lanzamiento de un proyecto.
-- **Motion Architect**, para motion graphics completos con storyboard.
-
-Vienen anotadas en `.claude/settings.json`, pero no se instalan solas: confía en la carpeta y corre `claude plugin install <nombre>@video-editor-architect --scope project` por cada una que quieras.
-
-## Llaves y gastos
+| Transcribir, cortar, subtítulos, director, render, QA | **$0** aparte de tu plan de Claude: corre en tu compu |
+| `/guion`, `/ganchos` | **$0** aparte de tu plan de Claude |
+| `/voz-local` (Kokoro-82M) | **$0**: corre en tu CPU, sin llaves |
+| `/broll-ia` en tu GPU | **$0** en dinero (luz y disco) |
+| `/broll-ia` en GPU alquilada | Por hora según el proveedor; Claude te dice el estimado y espera tu "sí" |
+| Apify (bajar reels con métricas), Gemini (análisis) | Opcionales, de pago; necesitan tu sí y `--si-gasto=<monto>` |
 
 > [!WARNING]
 > **Claude nunca lee, imprime ni te pide tus llaves.** Van en `~/.config/claude-editor/.env` y las escribes tú. `npx tsx herramientas/doctor.ts` solo dice si cada una está.
 
-Transcribir, cortar y renderizar no cuesta nada aparte de tu plan de Claude: corre en tu compu. Lo opcional que cuesta (Apify para bajar reels con sus métricas, Gemini para analizar contenido) necesita tu sí en el mismo turno, con el costo dicho antes, y los scripts no corren sin `--si-gasto=<monto>`.
-
-## Licencia de Remotion
-
 > [!NOTE]
-> Remotion es gratis para personas, organizaciones sin fines de lucro, evaluación y empresas de hasta 3 personas. Las empresas de 4 o más necesitan la Company License de Remotion. Como `render.ts` llama a `renderMedia()`, el render automático puede contar como "automation" en sus términos: consúltalo con Remotion si te aplica. Detalles en [docs/remotion.es.md](docs/remotion.es.md).
+> **Licencia de Remotion:** gratis para personas, organizaciones sin fines de lucro, evaluación y empresas de hasta 3 personas. Las empresas de 4 o más necesitan la Company License de Remotion. Como `render.ts` llama a `renderMedia()`, el render automático puede contar como "automation" en sus términos: consúltalo con Remotion si te aplica. Detalles en [docs/remotion.es.md](docs/remotion.es.md).
+
+## Marca de agua
+
+Cada reel lleva el **símbolo de Starbots en blanco**, a **60 % de opacidad**, en la **esquina inferior derecha de la zona segura** (dentro de x 135–945 · y 220–1600 en la base 1080×1920), encima de todas las capas. Así no la tapan la interfaz de Instagram ni la columna de íconos, y no tapa tu cara ni tus subtítulos.
+
+Se configura en `creador.json` → `marca_agua` (al armar cada edición, `armar-edl.ts` la copia a la EDL):
+
+```json
+"marca_agua": {
+  "activa": true,
+  "logo": "biblioteca/marca/starbots-symbol-white-160.png",
+  "opacidad": 0.6,
+  "posicion": "abajo-derecha",
+  "tamano_px": 64,
+  "margen_px": 16
+}
+```
+
+| Campo | Valores | Por defecto |
+|---|---|---|
+| `activa` | `true` / `false` | `true` |
+| `logo` | PNG relativo a `public/` (pon el tuyo en `biblioteca/marca/` y anota su licencia en `biblioteca/LICENCIAS.md`) | `biblioteca/marca/starbots-symbol-white-160.png` |
+| `opacidad` | 0.05–1 | 0.6 |
+| `posicion` | `abajo-derecha`, `abajo-izquierda`, `arriba-derecha`, `arriba-izquierda` | `abajo-derecha` |
+| `tamano_px` | 24–240 (px de la base 1080×1920) | 64 |
+| `margen_px` | 0–120 | 16 |
+
+- **Apagarla:** `"marca_agua": {"activa": false}`.
+- **Tu propio logo:** cambia `logo`. `validar.ts` revisa que el archivo exista.
+- **Ediciones viejas** (sin el campo) siguen siendo válidas y se renderizan con la marca por defecto.
+- Código: [`src/estilo/marca-agua.ts`](src/estilo/marca-agua.ts) (forma y posición) y [`src/reel/MarcaAgua.tsx`](src/reel/MarcaAgua.tsx) (la capa).
+
+## Estructura del repo
+
+```text
+starbots-video-editor/
+├── .claude/skills/        skills: empezar, editar, ajustar, aprender-estilo, entrenar-estilo, sfx, stickers,
+│                          grabar-demo + (Starbots) guion, ganchos, voz-local, broll-ia
+├── assets/                hero y banners (assets/brand/: logos de Starbots)
+├── biblioteca/            tus stickers, SFX, memes y fuentes, cada uno con su licencia (marca/: logo de la marca de agua)
+├── docs/                  instalación (Windows, macOS), skills recomendadas, licencia de Remotion
+├── estilo/                estilos aprendidos (estilo/estilos/<id>/)
+├── herramientas/          CLIs en TypeScript y Python (voz-local/: voz en off con Kokoro-82M)
+├── pruebas/               pruebas del motor original
+├── src/                   Remotion: esquema de la edición (esquema/), capas del reel (reel/), estilo (estilo/)
+├── third_party/licenses/  licencias completas de lo que se incorporó
+├── creador.example.json   tu perfil (cópialo a creador.json)
+├── CLAUDE.md · AGENTS.md  reglas para el agente
+├── NOTICE · LICENSE       aviso del autor original + Starbots; MIT
+└── THIRD_PARTY_NOTICES.md de dónde sale cada cosa y con qué licencia
+```
+
+Carpetas que crea el uso y git ignora: `entrada/`, `proyectos/<AAAA-MM-DD-tema>/`, `narraciones/<slug>/`, `public/` (solo enlaces).
+
+### Cómo se guarda tu estilo
+
+Cada estilo es una carpeta en `estilo/estilos/<id>/`: `perfil.md` (reglas en palabras normales, lo que nunca va, números de referencia con su n y su fuente, e historial de tus correcciones, literal y con fecha), `perfil.json` (los mismos valores para el código, con una sección `motor`), `aprendizajes.md` y `fuentes.json`. El registro es `estilo/estilos/estilos.json`. Más en [estilo/estilos/README.md](estilo/estilos/README.md).
+
+### Lo que este repo NO trae
+
+Ni videos, ni stickers, ni efectos de sonido, ni memes, ni fuentes, ni modelos de IA. Los únicos logos que trae son los de Starbots (marca de agua y README). Cada quien pone sus archivos y anota la licencia en [biblioteca/LICENCIAS.md](biblioteca/LICENCIAS.md); los modelos (whisper, Kokoro) se bajan a `EDITOR_MODELOS`, fuera del repo. Tampoco trae el estilo de nadie: el tuyo sale de tus reels o de los creadores que tú nombres.
 
 ## Preguntas frecuentes
 
 **¿Necesito saber programar?**
-No. `/empezar` te guía y te explica cada paso. Lo técnico que haces es instalar Claude Code y pegar unos comandos.
+No. `/empezar` te guía y te explica cada paso. Lo técnico es instalar Claude Code y pegar unos comandos.
 
 **¿Mis videos salen de mi compu?**
-La transcripción (whisper.cpp) y el render (Remotion) corren en tu compu. Lo que Claude lee para dirigir, como el texto y las hojas de contacto, pasa por tu sesión de Claude Code.
+La transcripción (whisper.cpp), la voz local (Kokoro) y el render (Remotion) corren en tu compu. Lo que Claude lee para dirigir, como el texto y las hojas de contacto, pasa por tu sesión de Claude Code.
+
+**¿Puedo quitar o cambiar la marca de agua?**
+Sí. `"marca_agua": {"activa": false}` en `creador.json` la apaga, y `logo` la cambia por la tuya. Ver [Marca de agua](#marca-de-agua).
+
+**¿La voz local suena como yo?**
+No. Kokoro trae voces fijas (en español: `em_alex`, `ef_dora`, `em_santa`) y no clona a nadie. Úsala para reels sin cara o borradores; si publicas con ella, avisa que es voz generada cuando la plataforma lo pida.
+
+**¿Necesito una GPU?**
+Para editar y para la voz local, no. Solo para generar B-roll con `/broll-ia` en tu propia máquina; si no tienes, se puede alquilar por hora (con tu sí y el costo dicho antes).
 
 **¿Funciona en Windows?**
 Sí. La cara y el OCR corren con Python en lugar de Apple Vision, y en Windows nativo no hay sandbox (en WSL2 sí). La [guía de Windows](docs/instalar-windows.es.md) explica las diferencias.
-
-**¿Puedo tener más de un estilo?**
-Sí. Cada uno vive en su carpeta y se registra en `estilos.json`. Al editar, Claude te pregunta cuál usar si no lo nombras.
 
 **¿Publica por mí?**
 No. Te entrega el MP4 final (`salida/final-vN.mp4`) y tú decides dónde subirlo.
@@ -232,38 +377,49 @@ No. Te entrega el MP4 final (`salida/final-vN.mp4`) y tú decides dónde subirlo
 **¿Y si no me gusta algo del reel?**
 Pídelo con `/ajustar`. Sale una versión nueva y la anterior se queda como estaba.
 
-## Contribuir
+**¿Puedo contribuir?**
+Sí: issues y PRs en español o inglés. Si tocas el motor, corre `npx vitest run` y `npx tsc --noEmit` antes de abrir el PR. Nunca subas videos, llaves, modelos ni datos de tus reels.
 
-Issues y PRs en español o inglés. Si tocas el motor, corre `npx vitest run` y `npx tsc --noEmit` antes de abrir el PR. Nunca subas videos, llaves ni datos de tus reels.
+## Créditos y licencias
 
-## Acerca de
+- **Proyecto original:** [video-editor-architect](https://github.com/soyenriquerocha/video-editor-architect) de **Enrique Rocha** ([@soyenriquerocha](https://www.instagram.com/soyenriquerocha) · [tododeia.com](https://www.tododeia.com)), licencia MIT. Todo el motor, las herramientas, las skills originales, los estilos y los banners de funciones son suyos. Su aviso en [`NOTICE`](NOTICE) y los encabezados de autor en el código se conservan intactos.
+- **Edición Starbots:** Starbots (Luis Rendón) · [starbots.dev](https://starbots.dev). Marca de agua, skills `/guion`, `/ganchos`, `/voz-local` y `/broll-ia`, `herramientas/voz-local/`, hero y banner de la serie.
+- **Ideas de terceros** (síntesis propia, sin copiar texto): [hook-master-skill](https://github.com/liamrjohnston/hook-master-skill) (MIT), [hooksmith](https://github.com/arhamhi/hooksmith) (MIT), [PostPlusAI/hook-skills](https://github.com/PostPlusAI/hook-skills) (Apache-2.0, modificado), [video-production-skills](https://github.com/Ucmp0001/video-production-skills) (MIT), [AttentionOS](https://github.com/evanbaker315/AttentionOS) (MIT).
+- **Voz:** [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) de hexgrad (pesos Apache-2.0, se bajan aparte) y [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT).
+- **Remotion** tiene su propia licencia (ver [Requisitos y costos](#requisitos-y-costos)).
+
+Tabla completa con commits y qué se tomó de cada uno: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Licencias completas: [`third_party/licenses/`](third_party/licenses/).
+
+## La serie Starbots Studio
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-serie-static.svg">
-  <img alt="La serie Architect: Jarvis Architect, Motion Architect y Video Editor Architect" src="assets/banner-serie.svg" width="100%">
+  <img alt="La serie Starbots Studio: starbots-video-editor, starbots-motion-studio y starbots-creative-studio" src="assets/banner-serie.svg" width="100%">
 </picture>
 
-Video Editor Architect es parte de la serie Architect de [tododeia](https://tododeia.com), junto con [Jarvis Architect](https://github.com/soyenriquerocha/jarvis-architect) y [Motion Architect](https://github.com/soyenriquerocha/motion-architect). Lo hizo Enrique Rocha ([@soyenriquerocha](https://www.instagram.com/soyenriquerocha)).
+| Repo | Para qué |
+|---|---|
+| **starbots-video-editor** (este) | Reels con IA: guion, gancho, edición, voz local y marca de agua |
+| [starbots-motion-studio](https://github.com/Lu1Startbots/starbots-motion-studio) | Motion graphics con Remotion y tu identidad de marca |
+| [starbots-creative-studio](https://github.com/Lu1Startbots/starbots-creative-studio) | Imagen y video con modelos abiertos, en tu GPU o una barata por hora |
 
-Nació de su propio editor de reels: el motor es el mismo con el que edita los suyos, sin sus datos.
+La serie se basa en la serie Architect de Enrique Rocha ([video-editor-architect](https://github.com/soyenriquerocha/video-editor-architect), [motion-architect](https://github.com/soyenriquerocha/motion-architect), [creative-architect](https://github.com/soyenriquerocha/creative-architect)).
 
 ## Licencia
 
-[MIT](LICENSE). Úsalo, cámbialo, compártelo.
+[MIT](LICENSE), con dos avisos de copyright: el original de Enrique Rocha (@soyenriquerocha) y el de Starbots (Luis Rendón). Si lo redistribuyes, conserva [`LICENSE`](LICENSE), [`NOTICE`](NOTICE) y [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 ---
 
 <p align="center">
-  Hecho por <a href="https://tododeia.com">tododeia.com</a> · <a href="https://www.instagram.com/soyenriquerocha">@soyenriquerocha</a>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/starbots-lockup-purple-black-160.png">
+    <img alt="Starbots" src="assets/brand/starbots-lockup-purple-white-160.png" height="40">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://star-history.com/#soyenriquerocha/video-editor-architect&Date">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=soyenriquerocha/video-editor-architect&type=Date&theme=dark">
-      <img alt="Historial de estrellas de Video Editor Architect" src="https://api.star-history.com/svg?repos=soyenriquerocha/video-editor-architect&type=Date" width="600">
-    </picture>
-  </a>
+  Hecho por <a href="https://starbots.dev">Starbots</a> · <a href="https://starbots.dev">starbots.dev</a>
 </p>
 
 <!-- marca-agua:inicio -->

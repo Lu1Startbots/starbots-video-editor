@@ -1,8 +1,8 @@
 {
-  "name": "video-editor-architect",
-  "version": "0.1.0",
+  "name": "starbots-video-editor",
+  "version": "1.0.0-starbots",
   "private": true,
-  "description": "AI reel editor: Claude directs, Remotion renders. / Editor de reels con IA: Claude dirige, Remotion renderiza.",
+  "description": "Starbots edition of video-editor-architect: AI reel editor (Claude directs, Remotion renders) with watermark, hook and script skills, free local voice-over and open-model B-roll. / Edición Starbots de video-editor-architect: editor de reels con IA, marca de agua, ganchos, guion, voz local gratis y B-roll con modelos abiertos.",
   "type": "module",
   "engines": {
     "node": ">=24"
@@ -43,5 +43,17 @@
     "typescript": "5.9.3",
     "vitest": "4.1.11"
   },
-  "author": "Enrique Rocha (@soyenriquerocha) (https://www.tododeia.com)"
+  "author": "Starbots (Luis Rendón) (https://starbots.dev)",
+  "contributors": [
+    "Enrique Rocha (@soyenriquerocha) (https://www.tododeia.com) — autor original de video-editor-architect"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/Lu1Startbots/starbots-video-editor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lu1Startbots/starbots-video-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lu1Startbots/starbots-video-editor/issues"
+  }
 }
