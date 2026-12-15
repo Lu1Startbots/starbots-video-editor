@@ -30,7 +30,7 @@ The installer (`herramientas/instalar.ts`, also `npm run instalar`) checks the m
 - On native Windows, say once: **Claude Code has no sandbox there** (it does on macOS, Linux and WSL2), so the rules are not enforced by the system; read each command before saying yes. Face tracking and OCR run with Python (RapidOCR + MediaPipe in the uv `.venv`) instead of Apple Vision. If models live elsewhere, the guides explain `EDITOR_WHISPER_MODELO`, `EDITOR_VAD_MODELO`, `EDITOR_VAD_CLI` and `EDITOR_MODELOS`.
 - Keys are optional at this point. If the doctor says a key is missing, explain what it is for and that they add it to `~/.config/claude-editor/.env` only if they want that paid service.
 - The `public/` links are already made by `npm ci` (`herramientas/preparar-public.ts`: symlinks on macOS/Linux, junctions on Windows).
-- Optional plugins (`docs/skills.md`): they are declared in `.claude/settings.json` but not installed. If they want one: `claude plugin install <name>@video-editor-architect --scope project`.
+- Optional plugins (`docs/skills.md`): they are declared in `.claude/settings.json` but not installed. If they want one: `claude plugin install <name>@starbots-video-editor --scope project`.
 
 ## 2. Creator profile
 If `creador.json` does not exist, copy `creador.example.json` to `creador.json`. Then ask, one by one:

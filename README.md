@@ -256,7 +256,7 @@ Con `/ajustar "<qué cambiar>"` sale una versión nueva (la anterior queda de so
 
 ### Habilidades de diseño y video (aparte)
 
-No vienen dentro del repo: cada una se instala aparte, con su licencia. En [docs/habilidades.es.md](docs/habilidades.es.md) está para qué sirve cada una y cómo instalarla: las skills oficiales de Remotion, UI UX Pro Max, las de Emil Kowalski, BRAG y Motion Architect. Vienen anotadas en `.claude/settings.json`, pero no se instalan solas: confía en la carpeta y corre `claude plugin install <nombre>@video-editor-architect --scope project` por cada una que quieras.
+No vienen dentro del repo: cada una se instala aparte, con su licencia. En [docs/habilidades.es.md](docs/habilidades.es.md) está para qué sirve cada una y cómo instalarla: las skills oficiales de Remotion, UI UX Pro Max, las de Emil Kowalski, BRAG y Motion Architect. Vienen anotadas en `.claude/settings.json`, pero no se instalan solas: confía en la carpeta y corre `claude plugin install <nombre>@starbots-video-editor --scope project` por cada una que quieras.
 
 ## Requisitos y costos
 

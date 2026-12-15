@@ -28,10 +28,10 @@ Lo que pasa al abrir el repo:
 2. Los plugins que vienen de un repo de GitHub **no se instalan solos**. Claude Code te avisa `Plugin "<nombre>" is enabled in project settings but isn't installed`. Instala los que quieras:
 
 ```bash
-claude plugin install ui-ux-pro-max@video-editor-architect --scope project
-claude plugin install hyperframes@video-editor-architect --scope project
-claude plugin install brag@video-editor-architect --scope project
-claude plugin install watch@video-editor-architect --scope project
+claude plugin install ui-ux-pro-max@starbots-video-editor --scope project
+claude plugin install hyperframes@starbots-video-editor --scope project
+claude plugin install brag@starbots-video-editor --scope project
+claude plugin install watch@starbots-video-editor --scope project
 claude plugin install frontend-design@claude-plugins-official --scope project
 claude plugin install skill-creator@claude-plugins-official --scope project
 ```

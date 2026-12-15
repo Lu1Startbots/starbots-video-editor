@@ -95,7 +95,7 @@ whisper-cli with large-v3, **without `--vad`** (with it, word timings come out o
 ## Install and help
 
 - macOS: `docs/install-macos.md` · Windows: `docs/install-windows.md` (Spanish: `docs/instalar-macos.es.md`, `docs/instalar-windows.es.md`).
-- Recommended skills and plugins: `docs/skills.md` (`docs/habilidades.es.md`). They are declared in `.claude/settings.json` but not installed automatically: the creator trusts the folder and runs `claude plugin install <name>@video-editor-architect --scope project`.
+- Recommended skills and plugins: `docs/skills.md` (`docs/habilidades.es.md`). They are declared in `.claude/settings.json` but not installed automatically: the creator trusts the folder and runs `claude plugin install <name>@starbots-video-editor --scope project`.
 - Remotion license: free for individuals, non-profits, evaluation and companies of up to 3 people; 4+ need a Company License, and automated rendering with `renderMedia()` may count as "automation" (they should ask Remotion). `docs/remotion.md` (`docs/remotion.es.md`).
 
 ## Starbots edition

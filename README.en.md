@@ -258,7 +258,7 @@ The new skills' instructions are written in Spanish (like the tool and folder na
 
 ### Design and video skills (separate)
 
-They don't ship with the repo: each one installs separately, under its own license. [docs/skills.md](docs/skills.md) says what each is for and how to install it: Remotion's official skills, UI UX Pro Max, Emil Kowalski's skills, BRAG and Motion Architect. They are listed in `.claude/settings.json` but don't install themselves: trust the folder and run `claude plugin install <name>@video-editor-architect --scope project` for each one you want.
+They don't ship with the repo: each one installs separately, under its own license. [docs/skills.md](docs/skills.md) says what each is for and how to install it: Remotion's official skills, UI UX Pro Max, Emil Kowalski's skills, BRAG and Motion Architect. They are listed in `.claude/settings.json` but don't install themselves: trust the folder and run `claude plugin install <name>@starbots-video-editor --scope project` for each one you want.
 
 ## Requirements and costs
 
