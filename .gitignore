@@ -15,6 +15,7 @@ proyectos/
 referencias/
 demos/
 out/
+narraciones/
 pruebas/fixtures/
 
 # Binarios de la biblioteca: cada quien pone los suyos, su licencia va en biblioteca/LICENCIAS.md
@@ -35,6 +36,10 @@ biblioteca/**/*.ttf
 biblioteca/**/*.otf
 biblioteca/**/*.woff
 biblioteca/**/*.woff2
+
+# Edición Starbots: el logo de la marca de agua por defecto SÍ se versiona (es nuestro; fila en biblioteca/LICENCIAS.md)
+# Starbots edition: the default watermark logo IS committed (ours; row in biblioteca/LICENCIAS.md)
+!biblioteca/marca/starbots-symbol-white-160.png
 
 # Sistema / System
 .DS_Store

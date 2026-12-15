@@ -10,12 +10,15 @@
  * - Subtítulos: proyectos/<slug>/subtitulos.json (los subtítulos y el estilo con que se midió su ancho).
  * - Dirección: si existe proyectos/<slug>/direccion.json (lo escribe el director: titular, tarjetas,
  *   stickers, inserts, zooms, efectos, sfx_extra, resaltar_palabras), se copia tal cual.
+ * - Marca de agua (edición Starbots): si creador.json trae "marca_agua", se copia a la EDL (src/estilo/marca-agua.ts);
+ *   si no, la EDL no lleva el campo y el render dibuja la marca por defecto.
  * Nunca sobrescribe: escribe la versión siguiente a la más alta que exista y la valida con validar.ts.
  * Sale con 0, 1 o 2 (ver herramientas/lib/fallo.ts).
  */
 import {existsSync, readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {EdicionBase, edicionVacia, type Edicion} from '../src/esquema/edicion';
+import {leerCreador} from './lib/creador';
 import {correr, esPrincipal, fallo} from './lib/fallo';
 import {RAIZ} from './lib/manifest';
 import {esSlugValido, REGLA_SLUG} from './lib/slug';
@@ -43,8 +46,11 @@ function leerJson(ruta: string, que: string): unknown {
 	}
 }
 
-/** Arma la edición a partir de los archivos del proyecto (sin escribir nada). */
-export function armarEdicion(slug: string, dirProyecto: string): Edicion {
+/**
+ * Arma la edición a partir de los archivos del proyecto (sin escribir nada). `marcaAgua` (opcional, edición Starbots):
+ * lo de creador.json → marca_agua; sin valor, la EDL no lleva el campo.
+ */
+export function armarEdicion(slug: string, dirProyecto: string, marcaAgua?: unknown): Edicion {
 	const rutaManifest = join(dirProyecto, 'manifest.json');
 	if (!existsSync(join(dirProyecto, 'base.mp4')) || !existsSync(rutaManifest)) {
 		throw fallo('armar la edición', `falta proyectos/${slug}/base.mp4`, 'corre primero cortes.ts y base.ts', 2);
@@ -77,10 +83,12 @@ export function armarEdicion(slug: string, dirProyecto: string): Edicion {
 			edicion.estilos = {...(edicion.estilos as object), ...(direccion.estilos as object)};
 		}
 	}
+	if (marcaAgua !== undefined && marcaAgua !== null) edicion.marca_agua = marcaAgua;
 	const r = EdicionBase.safeParse(edicion);
 	if (!r.success) {
 		const detalle = r.error.issues.map((i) => `${i.path.join('.') || '(raíz)'}: ${i.message}`).join('; ');
-		throw fallo('armar la edición', `lo que juntaron las etapas no cumple el contrato (${detalle})`, 'revisa subtitulos.json y direccion.json', 2);
+		const revisa = r.error.issues.some((i) => i.path[0] === 'marca_agua') ? 'revisa creador.json → marca_agua (src/estilo/marca-agua.ts)' : 'revisa subtitulos.json y direccion.json';
+		throw fallo('armar la edición', `lo que juntaron las etapas no cumple el contrato (${detalle})`, revisa, 2);
 	}
 	return r.data;
 }
@@ -90,7 +98,8 @@ async function main(): Promise<void> {
 	if (!slug) throw fallo('armar la edición', 'falta el slug', `corre ${USO}`, 2);
 	if (!esSlugValido(slug)) throw fallo('armar la edición', `"${slug}" no es un slug válido`, `usa ${REGLA_SLUG}`, 2);
 	const dir = join(RAIZ, 'proyectos', slug);
-	const edicion = armarEdicion(slug, dir);
+	const creador = leerCreador() as {marca_agua?: unknown};
+	const edicion = armarEdicion(slug, dir, creador.marca_agua);
 	const {hallazgos} = validarEdicion(edicion);
 	if (hallazgos.length > 0) {
 		for (const h of hallazgos) console.log(`  - [${h.regla}] ${h.donde}: ${h.detalle}`);

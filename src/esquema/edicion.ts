@@ -10,6 +10,7 @@
  * `Edicion` le suma las reglas de coherencia (orden de tiempos, ids únicos, límites) y es la que usa validar.ts.
  */
 import {z} from 'zod';
+import {MarcaAguaEsquema} from '../estilo/marca-agua';
 import {MotionEsquema, assetMotion, esMotionLibre} from '../estilo/motion';
 import {TextoVivoEsquema} from '../estilo/texto-vivo';
 
@@ -241,6 +242,11 @@ export const EdicionBase = z.object({
 	estilos: Estilos.default({}),
 	/** Estilo "texto vivo" (src/estilo/texto-vivo.ts): titulares detrás de ti, píldoras, notas, tarjetas y subtítulos pegados a ti. */
 	texto_vivo: TextoVivoEsquema.optional(),
+	/**
+	 * Marca de agua (edición Starbots, src/estilo/marca-agua.ts). Opcional: sin el campo se dibuja la marca por defecto
+	 * (símbolo de Starbots); {"activa": false} la apaga y {"logo": "biblioteca/marca/<tu-logo>.png"} la cambia.
+	 */
+	marca_agua: MarcaAguaEsquema.optional(),
 	audio: z.object({lufs: z.number().min(-30).max(-6), pico_dbtp: z.number().min(-9).max(0)}),
 });
 

@@ -12,6 +12,7 @@ import {DemoPantalla} from './DemoPantalla';
 import {ConDesenfoque} from './Desenfoque';
 import {ConFondoFlotante} from './Flotante';
 import {CapaInserts} from './Insert';
+import {CapaMarcaAgua} from './MarcaAgua';
 import {MotionInsert} from './motion/MotionInsert';
 import {CapaStickers} from './Sticker';
 import {CapaSubtitulos} from './Subtitulo';
@@ -30,6 +31,8 @@ import {ConZoom} from './Zoom';
  *      completa, src/estilo/franja.ts) → stickers → tarjetas → titular → subtítulos (los subtítulos van al final: encima de todo).
  *   Con `texto_vivo` (src/reel/TextoVivo.tsx): entre 1 y 2 van lo que va detrás de ti y tu silueta recortada; arriba de
  *   las tarjetas, sus píldoras, notas y tarjetas de UI; y sus subtítulos vivos reemplazan a los normales.
+ *   Edición Starbots: la marca de agua (src/reel/MarcaAgua.tsx, `marca_agua` en la EDL) va al final del contenedor 2,
+ *   encima de todo, en una esquina de la zona segura; {"activa": false} la apaga.
  *   3. Audio: SFX de stickers, tarjetas e inserts en su primer cuadro visible + su offset, y sfx_extra (si traen
  *      duracion_frames, cortados a esa duración con un fundido corto: el tecleo de los prompts).
  * Convención de cajas: caja.x / caja.y = CENTRO en base 1080×1920 (stickers, tarjetas, inserts en tarjeta).
@@ -160,6 +163,7 @@ export const Reel: React.FC<Edicion> = (edicion) => {
 				<CapaTitular titular={edicion.titular} estilo={estilos.titular} />
 				<CapaSubtitulos subtitulos={subtitulosNormales(edicion.subtitulos, edicion.texto_vivo)} resaltar={edicion.resaltar_palabras} estilo={estilos.subtitulos} />
 				<SubtitulosVivos subtitulos={edicion.subtitulos} resaltar={edicion.resaltar_palabras} vivo={edicion.texto_vivo} />
+				<CapaMarcaAgua marca={edicion.marca_agua} />
 			</AbsoluteFill>
 
 			{conSonido.map((x) => (

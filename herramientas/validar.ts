@@ -31,6 +31,7 @@
  *   R10 Demos: la de pantalla está usable (secretos revisados) y su trim cae dentro de la toma; la de terminal cumple
  *       su contrato y el insert dura lo que necesita su guion.
  *   R11 Archivos y rutas (reglas "archivo" y "ruta"): todo existe en public/, sin rutas absolutas ni "..", nada de entrada/.
+ *       (Edición Starbots: incluye el logo de `marca_agua` cuando la EDL trae ese campo activo.)
  *   R12 Zona segura de Reels (src/estilo/zona-segura.ts, guía de zona segura de Reels): tarjetas, prompts,
  *       stickers y logos dentro de x 135–945 e y 220–1600; subtítulos dentro de x 135–945 con su borde de abajo
  *       ≤ 1590; titular, inserts en tarjeta y textos de inserts dentro de x 35–1045 e y 220–1600 y sin tocar la
@@ -260,6 +261,9 @@ export function validarEdicion(datos: unknown, opciones: OpcionesValidar = {}): 
 			if (x.sfx) referidos.push([`inserts.${x.id}.sfx`, x.sfx.asset]);
 		});
 		e.sfx_extra.forEach((x, i) => referidos.push([`sfx_extra.${i}`, x.sfx.asset]));
+		// Edición Starbots: si la EDL trae marca_agua activa, su logo también tiene que existir en public/. Sin el campo,
+		// el render usa el logo por defecto que viene en el repo (biblioteca/marca/) y la cuenta de R11 no cambia.
+		if (e.marca_agua?.activa) referidos.push(['marca_agua.logo', e.marca_agua.logo]);
 		for (const [donde, rel] of referidos) {
 			revisado('R11');
 			if (rel.startsWith('/') || rel.includes('..')) {
