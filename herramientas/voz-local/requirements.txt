@@ -1,0 +1,14 @@
+# Voz local (edición Starbots): narración gratis y sin internet con Kokoro-82M (kokoro-onnx).
+# Va en el mismo .venv del proyecto (Python 3.12). numpy y onnxruntime usan las MISMAS versiones que
+# herramientas/py/requirements.txt para que los dos conjuntos convivan en un solo .venv.
+#
+#   uv venv .venv --python 3.12                                   (si aún no existe)
+#   uv pip install --python .venv/bin/python -r herramientas/voz-local/requirements.txt        (macOS / Linux)
+#   uv pip install --python .venv\Scripts\python.exe -r herramientas/voz-local/requirements.txt  (Windows)
+#
+# Los modelos NO se instalan aquí ni viven en el repo: los baja descargar_modelos.py (~354 MB) a
+# EDITOR_MODELOS/kokoro (por defecto ~/.cache/video-editor/modelos/kokoro) y los verifica con sha256.
+kokoro-onnx==0.6.1
+onnxruntime==1.31.0
+numpy==2.5.4
+soundfile==0.14.0

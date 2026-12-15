@@ -17,5 +17,16 @@
 		"pixabay": null
 	},
 	"voz": null,
-	"whisper_modelo": null
+	"whisper_modelo": null,
+	"marca_agua": {
+		"activa": true,
+		"logo": "biblioteca/marca/starbots-symbol-white-160.png",
+		"opacidad": 0.6,
+		"posicion": "abajo-derecha",
+		"tamano_px": 64
+	},
+	"voz_local": {
+		"voz": "em_alex",
+		"velocidad": 1.0
+	}
 }
