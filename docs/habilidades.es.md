@@ -2,6 +2,8 @@
 
 [English](skills.md)
 
+> **Edición Starbots:** además de las del proyecto original, este repo **sí trae** cuatro skills propias: `/ganchos`, `/guion`, `/voz-local` y `/broll-ia` (ver la sección "Skills de la edición Starbots" al final). El resto de esta página es del proyecto original.
+
 Ninguna de estas habilidades viene dentro del repo. Cada una se instala aparte, desde su autor y con su propia licencia. Aquí tienes para qué sirve cada una, cómo instalarla y qué licencia tiene. Todo se revisó el 2026-10-11; las fuentes están en [fuentes-investigacion.md](fuentes-investigacion.md).
 
 ## Qué usar para qué
@@ -14,6 +16,7 @@ Ninguna de estas habilidades viene dentro del repo. Cada una se instala aparte, 
 - **Estudiar videos de referencia para un estilo nuevo:** **watch** (claude-video).
 - **Video de lanzamiento de un proyecto:** **BRAG** (`/brag`, `/brag-slim`).
 - **Escribir tus propias habilidades:** **skill-creator** de Anthropic.
+- **Gancho, guion, voz en off gratis y B-roll con modelos abiertos (edición Starbots):** `/ganchos`, `/guion`, `/voz-local`, `/broll-ia` (vienen en el repo).
 
 ## Cómo recomienda plugins el repo
 
@@ -94,3 +97,16 @@ Las skills que no son plugins de Claude Code (las de Remotion y las de Emil Kowa
 - **Instalar (según su README):** `git clone https://github.com/soyenriquerocha/motion-architect.git` y luego `./install.sh`. Su manifiesto declara el marketplace `motion-architect` con el plugin `motion-architect`, así que `/plugin marketplace add soyenriquerocha/motion-architect` y `/plugin install motion-architect@motion-architect` deberían funcionar.
 - **Estado: sin verificar.** El 2026-10-11 el repo de GitHub respondió 404 a peticiones anónimas (privado o sin publicar), por eso no está en `marketplaces.json`. Agrégalo cuando sea público.
 - **Licencia:** MIT, según su `LICENSE` y su `plugin.json`. Renderiza con Remotion, así que aplica la licencia de Remotion.
+
+## Skills de la edición Starbots
+
+Vienen dentro de este repo (`.claude/skills/`), con licencia MIT (Starbots). Son síntesis propias; sus fuentes y licencias están en `THIRD_PARTY_NOTICES.md`.
+
+| Skill | Qué hace | Ejemplo |
+|---|---|---|
+| `/ganchos` | Diagnostica el gancho (0–3 s) con 4 fallas y un panel de espectadores, propone 3 ganchos de formatos distintos (voz, titular, primer cuadro, open loop, rehook) y los baja a `notas-director.json` | `/ganchos 2026-12-15-tema` |
+| `/guion` | Idea con evidencia, guion con gancho, tensión, payoff y un CTA, storyboard y revisión antes de grabar; `/guion semana` arma el plan semanal | `/guion "cómo responder 50 mensajes en 5 minutos"` |
+| `/voz-local` | Voz en off gratis y sin internet con Kokoro-82M: WAV + timeline + SRT y un crudo vertical MP4 para `/editar` | `/voz-local guion.md --slug 2026-12-15-tema --video` |
+| `/broll-ia` | Plan de B-roll generado con modelos abiertos (ComfyUI en [starbots-creative-studio](https://github.com/Lu1Startbots/starbots-creative-studio)), revisión de licencias, gasto solo con un sí, y entrada al reel con `procesar-inserts.ts` | `/broll-ia 2026-12-15-tema` |
+
+La serie Starbots Studio tiene dos repos hermanos: [starbots-motion-studio](https://github.com/Lu1Startbots/starbots-motion-studio) (motion graphics) y [starbots-creative-studio](https://github.com/Lu1Startbots/starbots-creative-studio) (imagen y video con modelos abiertos).

@@ -66,6 +66,7 @@ Tell them, short:
 - Changes to an edited reel: `/ajustar "<what to change>"`.
 - Learn again from newer reels: `/aprender-estilo`. A new style from other creators: `/entrenar-estilo`.
 - Sounds and stickers: `/sfx`, `/stickers` (each file with its license in `biblioteca/LICENCIAS.md`).
+- Starbots edition: before recording, `/guion` (script and storyboard) and `/ganchos` (the first 3 seconds); a reel without a face, `/voz-local` (free voice-over); missing footage, `/broll-ia` (open-model B-roll). The reel carries the Starbots watermark by default: `creador.json` → `marca_agua` changes or turns it off (`{"activa": false}`).
 - Everything (profile, styles, `ESTADO.md`) goes to git in their private repo; offer to commit when they ask.
 
 Update `ESTADO.md` at the end: `Estado:` line, what was done, what is next, decisions.

@@ -1,4 +1,6 @@
-# Video Editor Architect
+# Starbots Video Editor
+
+Starbots edition of [video-editor-architect](https://github.com/soyenriquerocha/video-editor-architect) by Enrique Rocha (@soyenriquerocha), MIT. The original author notices (`NOTICE`, `marca-agua` blocks, `id: er-2f298797` headers) are never edited or removed. What the Starbots edition adds is listed in "Starbots edition" below.
 
 AI reel editor. Claude **directs** (decides what happens and when) and writes the edit to `proyectos/<slug>/edicion-vN.json`; **Remotion** renders it as is. Everything that can be computed is done by deterministic, tested scripts.
 
@@ -35,6 +37,7 @@ Tool names, folders and flags are in Spanish (`herramientas/` = tools, `crudo` =
 - `biblioteca/`: stickers, SFX, memes and fonts the creator adds, each with its row in `LICENCIAS.md`.
 - `proyectos/<YYYY-MM-DD-topic>/`: one folder per reel, with its `manifest.json` (hash of inputs per stage).
 - EDL coordinates are on a **1080×1920 base**; the real canvas is 1440×2560 (×4/3).
+- `herramientas/voz-local/` (Starbots): free local voice-over with Kokoro-82M (Python, same `.venv`); output in `narraciones/<slug>/` (git-ignored).
 
 ## Commands
 
@@ -94,6 +97,14 @@ whisper-cli with large-v3, **without `--vad`** (with it, word timings come out o
 - macOS: `docs/install-macos.md` · Windows: `docs/install-windows.md` (Spanish: `docs/instalar-macos.es.md`, `docs/instalar-windows.es.md`).
 - Recommended skills and plugins: `docs/skills.md` (`docs/habilidades.es.md`). They are declared in `.claude/settings.json` but not installed automatically: the creator trusts the folder and runs `claude plugin install <name>@video-editor-architect --scope project`.
 - Remotion license: free for individuals, non-profits, evaluation and companies of up to 3 people; 4+ need a Company License, and automated rendering with `renderMedia()` may count as "automation" (they should ask Remotion). `docs/remotion.md` (`docs/remotion.es.md`).
+
+## Starbots edition
+
+- **Watermark** (`src/estilo/marca-agua.ts`, `src/reel/MarcaAgua.tsx`): optional EDL field `marca_agua`. Without it the reel shows the white Starbots symbol (`biblioteca/marca/starbots-symbol-white-160.png`, opacity 0.6) in the bottom-right corner of the safe zone, on top of every layer. `creador.json` → `marca_agua` (copied to the EDL by `armar-edl.ts`) changes it: `{"activa": false}` turns it off; `logo`, `opacidad`, `posicion` (`abajo-derecha`, `abajo-izquierda`, `arriba-derecha`, `arriba-izquierda`), `tamano_px`, `margen_px`. `validar.ts` (R11) checks the logo exists when the field is present and active. Old EDLs stay valid.
+- **New skills** (bodies in Spanish, answer in the creator's language): `/ganchos` (diagnose and write the 0–3 s hook and map it to `notas-director.json`), `/guion` (plan, script, storyboard and review before recording), `/voz-local` (script → WAV + timeline + SRT + optional vertical MP4 raw with Kokoro-82M, no keys, no cost), `/broll-ia` (plan open-model B-roll made in starbots-creative-studio, license check, spending only with a yes, then `procesar-inserts.ts`).
+- **Voice models** are downloaded on demand by `herramientas/voz-local/descargar_modelos.py` to `EDITOR_MODELOS/kokoro` and checked by sha256; never commit them. A synthetic voice is not the creator's voice: never use it to imitate a real person.
+- **AI-generated B-roll is never evidence**: real claims are shown with real captures or footage. Paid GPU time is spending: ask for a yes with the estimated amount first.
+- Third-party material and licenses: `THIRD_PARTY_NOTICES.md` and `third_party/licenses/`.
 
 ## Progress
 

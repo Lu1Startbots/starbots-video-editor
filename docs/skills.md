@@ -2,6 +2,8 @@
 
 [Español](habilidades.es.md)
 
+> **Starbots edition:** besides the original project's, this repo **does ship** four skills of its own: `/ganchos`, `/guion`, `/voz-local` and `/broll-ia` (see "Starbots edition skills" at the end). The rest of this page comes from the original project.
+
 None of the skills below ship inside this repository. Each one is installed separately, from its author, under its own license. This page tells you what to use for what, how to install it, and what its license is. Everything was checked on 2026-10-11; the sources are listed in [fuentes-investigacion.md](fuentes-investigacion.md).
 
 ## Quick map: which skill for which job
@@ -12,6 +14,7 @@ None of the skills below ship inside this repository. Each one is installed sepa
 - **Design (palettes, fonts for captions, cards and titles, design tokens):** **UI UX Pro Max** and Anthropic's **frontend-design**.
 - **Animation feel (easing, timing, springs):** **Emil Kowalski's skills** (`emil-design-eng`, `animate`, `review-animations`, `improve-animations`, `animation-vocabulary`).
 - **Studying reference videos for a new style:** **watch** (claude-video).
+- **Hook, script, free voice-over and open-model B-roll (Starbots edition):** `/ganchos`, `/guion`, `/voz-local`, `/broll-ia` (shipped in this repo).
 - **Launch or promo videos of a project:** **BRAG** (`/brag`, `/brag-slim`).
 - **Writing your own skills:** Anthropic's **skill-creator**.
 
@@ -94,3 +97,16 @@ Skills that are not Claude Code plugins (Remotion and Emil Kowalski's) are insta
 - **Install (from its README):** `git clone https://github.com/soyenriquerocha/motion-architect.git`, then `./install.sh`. Its plugin manifest declares the marketplace `motion-architect` with the plugin `motion-architect`, so `/plugin marketplace add soyenriquerocha/motion-architect` and `/plugin install motion-architect@motion-architect` should work.
 - **Status: not verified.** On 2026-10-11 the GitHub repo returned 404 to anonymous requests (private or not published yet), so it is not in `marketplaces.json`. Add it once the repo is public.
 - **License:** MIT, per its `LICENSE` and `plugin.json`. It renders with Remotion, so the Remotion license applies.
+
+## Starbots edition skills
+
+Shipped in this repo (`.claude/skills/`), MIT (Starbots). They are original syntheses; their sources and licenses are in `THIRD_PARTY_NOTICES.md`. Their bodies are in Spanish and they answer in the creator's language.
+
+| Skill | What it does | Example |
+|---|---|---|
+| `/ganchos` | Diagnoses the hook (0–3 s) with 4 failure modes and a viewer panel, proposes 3 hooks in different formats (spoken line, on-screen title, first frame, open loop, rehook) and maps them to `notas-director.json` | `/ganchos 2026-12-15-topic` |
+| `/guion` | Idea with evidence, script with hook, tension, payoff and one CTA, storyboard and review before recording; `/guion semana` builds a weekly plan | `/guion "how to answer 50 messages in 5 minutes"` |
+| `/voz-local` | Free, offline voice-over with Kokoro-82M: WAV + timeline + SRT and a vertical MP4 raw for `/editar` | `/voz-local script.md --slug 2026-12-15-topic --video` |
+| `/broll-ia` | Plans open-model B-roll (ComfyUI in [starbots-creative-studio](https://github.com/Lu1Startbots/starbots-creative-studio)), checks licenses, spends only with a yes, and brings it in with `procesar-inserts.ts` | `/broll-ia 2026-12-15-topic` |
+
+The Starbots Studio series has two sibling repos: [starbots-motion-studio](https://github.com/Lu1Startbots/starbots-motion-studio) (motion graphics) and [starbots-creative-studio](https://github.com/Lu1Startbots/starbots-creative-studio) (open-model image and video).
