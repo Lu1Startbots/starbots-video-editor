@@ -4,6 +4,12 @@ Todos los cambios de la edición Starbots. El proyecto base es
 [video-editor-architect](https://github.com/soyenriquerocha/video-editor-architect) de Enrique Rocha (@soyenriquerocha),
 MIT, tomado en el commit `ac8e7d8dd3c8e51830cc060f3c2d507c5ab108ee`.
 
+## Sin publicar — 2026-12-16
+
+### Cambiado
+
+- El README principal ahora está en inglés (`README.md`); el español pasa a `README.es.md`. El bloque `marca-agua` del autor original se copia tal cual al final del README en inglés y sigue intacto en el español.
+
 ## 1.0.0-starbots — 2026-12-15
 
 Primera versión de **starbots-video-editor**.
